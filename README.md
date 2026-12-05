@@ -20,6 +20,7 @@ Isaac Sim / Isaac Lab, ROS 2, 강화학습, 로봇 매니퓰레이터를 실습 
 
 | 저장소 | 내용 |
 |---|---|
+| [isaaclab-franka-cabinet-curriculum](https://github.com/halonaK/isaaclab-franka-cabinet-curriculum) | Isaac Lab Franka 서랍 열기 reward shaping 커리큘럼 (PPO, C0~C7 단계별 + 자동 커리큘럼) |
 | [e0509_vision_lab](https://github.com/halonaK/e0509_vision_lab) | Doosan E0509 + 그리퍼 + RealSense eye-to-hand Pick & Place (ROS 2 Jazzy) |
 | [ros2_simple_arm](https://github.com/halonaK/ros2_simple_arm) | 1~3축 매니퓰레이터 URDF/Xacro, RViz2, Gazebo Harmonic, MoveIt |
 | [gyeonggitech-ros2-basic](https://github.com/halonaK/gyeonggitech-ros2-basic) | 경기테크노협회 ROS 2 Basic 차시별 완성 코드 |
